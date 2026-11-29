@@ -1,0 +1,25 @@
+{
+  "name": "restful-booker-api-tests",
+  "version": "1.0.0",
+  "description": "Automated API test suite for Restful-Booker using Postman, Newman, and GitHub Actions (CI/CD).",
+  "main": "index.js",
+  "scripts": {
+    "test": "newman run collections/restful-booker.postman_collection.json -e environments/restful-booker.postman_environment.json -r cli,htmlextra"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rsnsxpro/restful-booker-api-tests.git"
+  },
+  "keywords": [],
+  "author": "BugWarden",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rsnsxpro/restful-booker-api-tests/issues"
+  },
+  "homepage": "https://github.com/rsnsxpro/restful-booker-api-tests#readme",
+  "devDependencies": {
+    "newman": "^6.2.3",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
